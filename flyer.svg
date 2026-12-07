@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff9f5"/>
+      <stop offset="0.55" stop-color="#f9eef2"/>
+      <stop offset="1" stop-color="#f3e5e9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(1040 280) rotate(135) scale(520)">
+      <stop offset="0" stop-color="#f4b062" stop-opacity=".55"/>
+      <stop offset="0.5" stop-color="#e96975" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#e96975" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="58" height="58" patternUnits="userSpaceOnUse">
+      <path d="M58 0H0V58" fill="none" stroke="#6e2845" stroke-opacity=".055" stroke-width="2"/>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="20" stdDeviation="30" flood-color="#55203a" flood-opacity=".15"/>
+    </filter>
+    <clipPath id="portraitClip">
+      <circle cx="250" cy="1590" r="170"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1080" height="1920" fill="url(#background)"/>
+  <rect width="1080" height="1920" fill="url(#grid)"/>
+  <rect width="1080" height="1920" fill="url(#glow)"/>
+
+  <path d="M0 0h1080v78C820 58 658 121 455 97 275 76 129 49 0 82Z" fill="#6e2845"/>
+  <circle cx="1000" cy="256" r="170" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3"/>
+  <circle cx="76" cy="1255" r="210" fill="none" stroke="#d85d78" stroke-opacity=".15" stroke-width="3"/>
+
+  <g font-family="Heebo, Arial, sans-serif" text-anchor="end">
+    <text x="900" y="185" fill="#6e2845" font-size="32" font-weight="700">מחפשים קהילה מקצועית שיש בה גם לב?</text>
+    <text x="900" y="330" fill="#6e2845" font-size="126" font-weight="800" letter-spacing="-6">מרחב הקשבה</text>
+    <text x="900" y="403" fill="#8d4862" font-size="34" font-weight="500">
+      <tspan x="900">מפגשים פרונטליים שמאפשרים מרחב לשיתוף</tspan>
+      <tspan x="900" dy="50">ולהקשבה נדיבה</tspan>
+    </text>
+
+    <g transform="translate(100 525)" filter="url(#shadow)">
+      <rect width="880" height="180" rx="36" fill="#fff" fill-opacity=".92"/>
+      <text x="820" y="60" fill="#d85d78" font-size="27" font-weight="800">למי?</text>
+      <text x="820" y="112" fill="#55203a" font-size="34" font-weight="700">למטפלי גוף ונפש ולמנטורים</text>
+      <text x="820" y="154" fill="#55203a" font-size="34" font-weight="700">לאורח חיים בריא</text>
+      <circle cx="90" cy="90" r="45" fill="#f3bd72"/>
+      <path d="M90 64v52M64 90h52" stroke="#6e2845" stroke-width="7" stroke-linecap="round"/>
+    </g>
+
+    <text x="900" y="790" fill="#6e2845" font-size="29" font-weight="800">מה הקהילה מעניקה?</text>
+
+    <g transform="translate(100 835)">
+      <rect width="276" height="150" rx="28" fill="#6e2845"/>
+      <text x="238" y="68" fill="#f8c575" font-size="26" font-weight="700">צמיחה</text>
+      <text x="238" y="108" fill="#fff" font-size="26" font-weight="500">והתפתחות</text>
+
+      <rect x="302" width="276" height="150" rx="28" fill="#d85d78"/>
+      <text x="540" y="68" fill="#fff5df" font-size="26" font-weight="700">שיתופי</text>
+      <text x="540" y="108" fill="#fff" font-size="26" font-weight="500">פעולה</text>
+
+      <rect x="604" width="276" height="150" rx="28" fill="#f3bd72"/>
+      <text x="842" y="68" fill="#6e2845" font-size="26" font-weight="700">תמיכה</text>
+      <text x="842" y="108" fill="#6e2845" font-size="26" font-weight="500">הדדית</text>
+    </g>
+
+    <g transform="translate(100 1055)" filter="url(#shadow)">
+      <rect width="880" height="335" rx="42" fill="#55203a"/>
+      <text x="820" y="72" fill="#f8c575" font-size="31" font-weight="800">מפגש פתיחה</text>
+      <text x="820" y="176" fill="#fff" font-size="78" font-weight="700">15.12.2026</text>
+      <line x1="60" y1="216" x2="820" y2="216" stroke="#fff" stroke-opacity=".2" stroke-width="2"/>
+
+      <text x="660" y="268" fill="#cfa9b8" font-size="22" text-anchor="middle">שעה</text>
+      <text x="660" y="308" fill="#fff" font-size="29" font-weight="600" text-anchor="middle">19:00</text>
+      <text x="230" y="268" fill="#cfa9b8" font-size="22" text-anchor="middle">מיקום</text>
+      <text x="230" y="308" fill="#fff" font-size="27" font-weight="600" text-anchor="middle">יימסר בהמשך</text>
+    </g>
+
+    <circle cx="250" cy="1590" r="184" fill="#fff" filter="url(#shadow)"/>
+    <image href="hadas-tal.jpg" x="80" y="1420" width="340" height="340" preserveAspectRatio="xMidYMid slice" clip-path="url(#portraitClip)"/>
+    <circle cx="250" cy="1590" r="170" fill="none" stroke="#fff" stroke-width="8"/>
+
+    <text x="900" y="1495" fill="#d85d78" font-size="27" font-weight="800">בהנחיית</text>
+    <text x="900" y="1570" fill="#55203a" font-size="65" font-weight="800">הדס טל</text>
+    <text x="900" y="1620" fill="#6e2845" font-size="27" font-weight="600">מטפלת רגשית ומאמנת אישית</text>
+    <text x="900" y="1666" fill="#7f5063" font-size="24" font-weight="400">
+      <tspan x="900">מנחת סדנאות וקורסים להקשבה נדיבה</tspan>
+      <tspan x="900" dy="39">מאז 1997</tspan>
+    </text>
+
+    <g transform="translate(100 1790)">
+      <rect width="880" height="100" rx="50" fill="#d85d78"/>
+      <text x="500" y="64" fill="#fff" font-size="31" font-weight="800" text-anchor="middle">להרשמה: example.com/register</text>
+      <path d="M82 50h48m0 0-17-17m17 17-17 17" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
