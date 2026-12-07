@@ -16,8 +16,10 @@
     />
     <link rel="stylesheet" href="styles.css" />
     <script src="form.js" defer></script>
+    <script src="accessibility.js" defer></script>
   </head>
   <body>
+    <a class="skip-link" href="#main-content">דלג לתוכן המרכזי</a>
     <header class="site-header">
       <a class="brand" href="#top" aria-label="מרחב הקשבה — דף הבית">
         <span class="brand-mark" aria-hidden="true">
@@ -34,7 +36,7 @@
       <a class="button button-small" href="#registration">להרשמה</a>
     </header>
 
-    <main id="top">
+    <main id="main-content" tabindex="-1">
       <section class="hero">
         <div class="orb orb-one"></div>
         <div class="orb orb-two"></div>
@@ -295,5 +297,36 @@
       </a>
       <p>פרויקט תרגול · פרטי המפגש וקישור ההרשמה להמחשה בלבד</p>
     </footer>
+
+    <div class="accessibility-widget">
+      <button
+        class="accessibility-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="accessibility-menu"
+      >
+        <span aria-hidden="true">♿</span>
+        <span>נגישות</span>
+      </button>
+      <div
+        class="accessibility-menu"
+        id="accessibility-menu"
+        aria-label="אפשרויות נגישות"
+        hidden
+      >
+        <div class="accessibility-menu-header">
+          <strong>התאמות נגישות</strong>
+          <button type="button" data-a11y-close aria-label="סגירת תפריט הנגישות">×</button>
+        </div>
+        <button type="button" data-a11y-action="font-increase">הגדלת טקסט</button>
+        <button type="button" data-a11y-action="contrast">ניגודיות גבוהה</button>
+        <button type="button" data-a11y-action="grayscale">גווני אפור</button>
+        <button type="button" data-a11y-action="links">הדגשת קישורים</button>
+        <button type="button" data-a11y-action="readable-font">גופן קריא</button>
+        <button class="accessibility-reset" type="button" data-a11y-action="reset">
+          איפוס התאמות
+        </button>
+      </div>
+    </div>
   </body>
 </html>
