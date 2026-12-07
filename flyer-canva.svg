@@ -32,7 +32,8 @@
   <circle cx="76" cy="1255" r="210" fill="none" stroke="#d85d78" stroke-opacity=".15" stroke-width="3"/>
 
   <g font-family="Heebo, Arial, sans-serif" text-anchor="end">
-    <text x="900" y="185" fill="#6e2845" font-size="32" font-weight="700">מחפשים קהילה מקצועית שיש בה גם לב?</text>
+    <text x="900" y="185" fill="#6e2845" font-size="32" font-weight="700">מחפשים קהילה מקצועית שיש בה גם לב</text>
+    <text x="372" y="185" fill="#6e2845" font-size="32" font-weight="700">?</text>
     <text x="900" y="330" fill="#6e2845" font-size="126" font-weight="800" letter-spacing="-6">מרחב הקשבה</text>
     <text x="900" y="403" fill="#8d4862" font-size="34" font-weight="500">
       <tspan x="900">מפגשים פרונטליים שמאפשרים מרחב לשיתוף</tspan>
@@ -41,14 +42,16 @@
 
     <g transform="translate(100 525)" filter="url(#shadow)">
       <rect width="880" height="180" rx="36" fill="#fff" fill-opacity=".92"/>
-      <text x="820" y="60" fill="#d85d78" font-size="27" font-weight="800">למי?</text>
+      <text x="820" y="60" fill="#d85d78" font-size="27" font-weight="800">למי</text>
+      <text x="784" y="60" fill="#d85d78" font-size="27" font-weight="800">?</text>
       <text x="820" y="112" fill="#55203a" font-size="34" font-weight="700">למטפלי גוף ונפש ולמנטורים</text>
       <text x="820" y="154" fill="#55203a" font-size="34" font-weight="700">לאורח חיים בריא</text>
       <circle cx="90" cy="90" r="45" fill="#f3bd72"/>
       <path d="M90 64v52M64 90h52" stroke="#6e2845" stroke-width="7" stroke-linecap="round"/>
     </g>
 
-    <text x="900" y="790" fill="#6e2845" font-size="29" font-weight="800">מה הקהילה מעניקה?</text>
+    <text x="900" y="790" fill="#6e2845" font-size="29" font-weight="800">מה הקהילה מעניקה</text>
+    <text x="660" y="790" fill="#6e2845" font-size="29" font-weight="800">?</text>
 
     <g transform="translate(100 835)">
       <rect width="276" height="150" rx="28" fill="#6e2845"/>
@@ -67,7 +70,7 @@
     <g transform="translate(100 1055)" filter="url(#shadow)">
       <rect width="880" height="335" rx="42" fill="#55203a"/>
       <text x="820" y="72" fill="#f8c575" font-size="31" font-weight="800">מפגש פתיחה</text>
-      <text x="820" y="176" fill="#fff" font-size="78" font-weight="700">15.12.2026</text>
+      <text x="820" y="176" fill="#fff" font-size="78" font-weight="700">14.12.2026</text>
       <line x1="60" y1="216" x2="820" y2="216" stroke="#fff" stroke-opacity=".2" stroke-width="2"/>
 
       <text x="660" y="268" fill="#cfa9b8" font-size="22" text-anchor="middle">שעה</text>
@@ -90,7 +93,7 @@
 
     <g transform="translate(100 1790)">
       <rect width="880" height="100" rx="50" fill="#d85d78"/>
-      <text x="500" y="64" fill="#fff" font-size="31" font-weight="800" text-anchor="middle">להרשמה: example.com/register</text>
+      <text x="500" y="64" fill="#fff" font-size="24" font-weight="800" text-anchor="middle">https://listening-space-practice.yali.website</text>
       <path d="M82 50h48m0 0-17-17m17 17-17 17" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
   </g>

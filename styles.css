@@ -423,6 +423,348 @@ h2 {
   font-size: 12px;
 }
 
+.registration {
+  margin-inline: calc(50% - 50vw);
+  padding: 120px max(24px, calc((100vw - 1060px) / 2));
+  display: grid;
+  grid-template-columns: 0.72fr 1.28fr;
+  align-items: start;
+  gap: 8%;
+  background:
+    linear-gradient(rgba(85, 32, 58, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(85, 32, 58, 0.045) 1px, transparent 1px),
+    var(--cream);
+  background-size: 58px 58px;
+}
+
+.form-intro {
+  position: sticky;
+  top: 40px;
+}
+
+.form-intro > p:not(.eyebrow) {
+  color: var(--ink-soft);
+  font-size: 18px;
+}
+
+.form-event-summary {
+  margin-top: 42px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 22px;
+  color: white;
+  background: var(--ink);
+}
+
+.form-event-summary span {
+  margin-bottom: 20px;
+  color: var(--sun);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.form-event-summary strong {
+  font-size: 23px;
+}
+
+.form-event-summary small {
+  margin-top: 4px;
+  color: #d7bec8;
+}
+
+.registration-form {
+  padding: 54px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 30px 80px rgba(85, 32, 58, 0.1);
+}
+
+.registration-form::before,
+.registration-form::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.registration-form::before {
+  width: 140px;
+  height: 140px;
+  top: -72px;
+  left: -55px;
+  background: rgba(243, 189, 114, 0.28);
+}
+
+.registration-form::after {
+  width: 90px;
+  height: 90px;
+  right: -42px;
+  top: 34%;
+  border: 2px solid rgba(216, 93, 120, 0.18);
+}
+
+.registration-form > * {
+  position: relative;
+  z-index: 1;
+}
+
+.form-step {
+  margin-bottom: 24px;
+  padding-bottom: 28px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.form-step > span {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  color: var(--ink);
+  background: var(--sun);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.form-step p,
+.form-step small {
+  margin: 0;
+}
+
+.form-step p {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.form-step small,
+.full-field small,
+.field-grid label small {
+  color: var(--ink-soft);
+}
+
+.form-progress {
+  margin-bottom: 42px;
+  padding: 18px 20px;
+  border-radius: 16px;
+  background: #fff5f6;
+}
+
+.progress-track {
+  height: 9px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #ead9df;
+}
+
+.progress-track span {
+  width: 0;
+  height: 100%;
+  display: block;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--coral), var(--sun));
+  transition: width 300ms ease;
+}
+
+.form-progress p {
+  margin: 8px 0 0;
+  color: var(--ink-soft);
+  font-size: 12px;
+}
+
+.form-progress strong {
+  margin-inline-end: 4px;
+  color: var(--coral);
+}
+
+.field-grid {
+  margin-bottom: 28px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.registration-form label > span,
+.registration-form legend {
+  display: block;
+  margin-bottom: 9px;
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.field-grid label small {
+  min-height: 21px;
+  display: block;
+  margin: -5px 0 9px;
+  font-size: 12px;
+}
+
+.registration-form input[type="text"],
+.registration-form input[type="tel"],
+.registration-form input[type="email"],
+.registration-form textarea {
+  width: 100%;
+  padding: 15px 17px;
+  border: 1px solid rgba(85, 32, 58, 0.2);
+  border-radius: 13px;
+  outline: none;
+  color: var(--ink);
+  background: #fffdfa;
+  font: inherit;
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.registration-form textarea {
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.registration-form input:focus,
+.registration-form textarea:focus {
+  border-color: var(--coral);
+  box-shadow: 0 0 0 4px rgba(216, 93, 120, 0.13);
+}
+
+.registration-form input::placeholder,
+.registration-form textarea::placeholder {
+  color: #ae909d;
+}
+
+.full-field {
+  margin-bottom: 34px;
+  display: block;
+}
+
+.full-field small {
+  display: block;
+  margin: -5px 0 10px;
+  font-size: 13px;
+}
+
+.registration-form fieldset {
+  margin: 0 0 36px;
+  padding: 0;
+  border: 0;
+}
+
+.field-help {
+  margin: -5px 0 15px;
+  color: var(--ink-soft);
+  font-size: 13px;
+}
+
+.choice-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.choice-grid-compact {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.choice {
+  min-height: 58px;
+  padding: 13px 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  border: 1px solid rgba(85, 32, 58, 0.17);
+  border-radius: 13px;
+  background: #fffdfa;
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease,
+    border-color 180ms ease,
+    background 180ms ease;
+}
+
+.choice:hover {
+  transform: translateY(-2px);
+  border-color: var(--coral);
+  background: #fff5f6;
+  box-shadow: 0 9px 22px rgba(85, 32, 58, 0.09);
+}
+
+.choice:has(input:checked) {
+  transform: translateY(-2px);
+  border-color: var(--coral);
+  background: #ffe9ed;
+  box-shadow: 0 9px 22px rgba(216, 93, 120, 0.14);
+}
+
+.choice:nth-child(3n + 2):has(input:checked) {
+  border-color: #e0a84f;
+  background: #fff2d9;
+}
+
+.choice:nth-child(3n):has(input:checked) {
+  border-color: #a76d85;
+  background: #f4e8ee;
+}
+
+.choice input {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+  accent-color: var(--coral);
+}
+
+.choice span {
+  margin: 0 !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+}
+
+.form-submit {
+  padding-top: 34px;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  border-top: 1px solid var(--line);
+}
+
+.form-submit button {
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.form-submit button::after {
+  content: " ←";
+}
+
+.form-submit p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.form-status {
+  min-height: 26px;
+  margin: 18px 0 0;
+  color: #a33b55;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form-status.is-success {
+  color: #3c725f;
+}
+
 .closing {
   margin-bottom: 60px;
   padding: 70px 7%;
@@ -526,6 +868,16 @@ footer p {
     gap: 45px;
   }
 
+  .registration {
+    padding-block: 88px;
+    grid-template-columns: 1fr;
+    gap: 46px;
+  }
+
+  .form-intro {
+    position: static;
+  }
+
   .benefits {
     padding-block: 88px;
   }
@@ -540,6 +892,14 @@ footer p {
 
   .portrait {
     max-width: 460px;
+  }
+
+  .registration-form {
+    padding: 35px 25px;
+  }
+
+  .choice-grid-compact {
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .closing {
@@ -571,5 +931,19 @@ footer p {
 
   h2 {
     font-size: 40px;
+  }
+
+  .field-grid,
+  .choice-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .choice-grid-compact {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .form-submit {
+    align-items: flex-start;
+    flex-direction: column;
   }
 }
