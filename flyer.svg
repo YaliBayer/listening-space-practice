@@ -74,7 +74,7 @@
       <text x="660" y="268" fill="#cfa9b8" font-size="22" text-anchor="middle">שעה</text>
       <text x="660" y="308" fill="#fff" font-size="29" font-weight="600" text-anchor="middle">19:00</text>
       <text x="230" y="268" fill="#cfa9b8" font-size="22" text-anchor="middle">מיקום</text>
-      <text x="230" y="308" fill="#fff" font-size="27" font-weight="600" text-anchor="middle">יימסר בהמשך</text>
+      <text x="230" y="308" fill="#fff" font-size="27" font-weight="600" text-anchor="middle">בקליקה</text>
     </g>
 
     <circle cx="250" cy="1590" r="184" fill="#fff" filter="url(#shadow)"/>
